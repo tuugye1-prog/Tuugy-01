@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-100 text-slate-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .scada-card {
+    @apply bg-slate-800/60 backdrop-blur border border-slate-700/50 rounded-xl p-4;
+  }
+  .scada-label {
+    @apply text-xs font-semibold tracking-wider text-slate-400 uppercase;
+  }
+  .scada-value {
+    @apply text-2xl font-bold text-slate-100 tabular-nums;
+  }
+  .control-group {
+    @apply bg-white rounded-xl border border-slate-200 p-4 shadow-sm;
+  }
+  .slider-track {
+    @apply w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-blue-600;
+  }
+}
